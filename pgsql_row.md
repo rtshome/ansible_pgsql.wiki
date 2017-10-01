@@ -1,11 +1,11 @@
 ## pgsql_table: add or remove a row from PostgreSQL table
 
-- [Synopsis](#Synopsis)
-- [Requirements](#Requirements)
-- [Options](#Options)
-- [Examples](#Examples)
-- [Return Values](#Return-Values)
-- [Notes](#Notes)
+- [Synopsis](#synopsis)
+- [Requirements](#requirements)
+- [Options](#options)
+- [Examples](#examples)
+- [Return Values](#return-values)
+- [Notes](#notes)
 
 ### Synopsis
 
