@@ -12,8 +12,8 @@ rtshome.pgsql provides four new ansible modules for Postgresql:
 
 ## [pgsql_table](pgsql_table)
 
-## [pgsql_row] (pgsql_row)
+## [pgsql_row](pgsql_row)
 
-## [pgsql_query] (pgsql_query)
+## [pgsql_query](pgsql_query)
 
-## [pgsql_command] (pgsql_command)
+## [pgsql_command](pgsql_command)
