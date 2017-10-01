@@ -46,6 +46,12 @@ row | yes | | | Dictionary with the fields of the row
 
 ### Return Values
 
+name | description | returned | type 
+---- | ------------| -------- | ---- 
+executed_query | the body of the last query sent to the backend (including bound arguments) as bytes string | success | string 
+executed_command | the body of the command executed to insert the missing row including bound arguments | success | string 
+
+
 ### Notes
 
 This module uses psycopg2, a Python PostgreSQL database adapter.
