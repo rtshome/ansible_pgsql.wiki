@@ -4,7 +4,7 @@
 - [Requirements](#Requirements)
 - [Options](#Options)
 - [Examples](#Examples)
-- [Return Values](#Return)
+- [Return Values](#Return-Values)
 - [Notes](#Notes)
 
 ### Synopsis
