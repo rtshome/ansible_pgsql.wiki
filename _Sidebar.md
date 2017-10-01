@@ -1,6 +1,5 @@
-##[Home](home)
-
-##[Installation](installation)
+- [Home](home)
+- [Installation](installation)
 
 ##[Basic usage](usage)
 
