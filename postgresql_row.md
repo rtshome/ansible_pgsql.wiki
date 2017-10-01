@@ -1,4 +1,4 @@
-## pgsql_table: add or remove a row from PostgreSQL table
+## postgresql_table: add or remove a row from PostgreSQL table
 
 - [Synopsis](#synopsis)
 - [Requirements](#requirements)
