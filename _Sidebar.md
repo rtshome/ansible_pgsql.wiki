@@ -1,6 +1,6 @@
 ## [Installation](installation)
 
-##[Basic usage](usage)
+## [Basic usage](usage)
 
 ## Modules Docs
 
