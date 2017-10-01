@@ -1,4 +1,4 @@
-## pgsql_table: add or drop a table in a remote database
+## postgresql_table: add or drop a table in a remote database
 
 - [Synopsis](#Synopsis)
 - [Requirements](#Requirements)
