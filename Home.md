@@ -4,16 +4,16 @@ rtshome.pgsql provides four new ansible modules for Postgresql:
   - pgsql_query: execute an arbitrary query in database and return results
   - pgsql_command: execute an arbitrary query in database
 
-# [Installation](Installation)
+## [Installation](Installation)
 
-# [Basic usage](Usage)
+## [Basic usage](Usage)
 
-# Modules Docs
+## Modules Docs
 
-## [pgsql_table](pgsql_table)
+### [pgsql_table](pgsql_table)
 
-## [pgsql_row](pgsql_row)
+### [pgsql_row](pgsql_row)
 
-## [pgsql_query](pgsql_query)
+### [pgsql_query](pgsql_query)
 
-## [pgsql_command](pgsql_command)
+### [pgsql_command](pgsql_command)
