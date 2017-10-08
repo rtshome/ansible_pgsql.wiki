@@ -40,7 +40,8 @@ parameters | yes | | | Parameters of the query as list (if positional parameters
 - postgresql_query:
     database: my_app
     query: "SELECT * FROM pg_tables WHERE tablename = %(table_name)s"
-        table_name: pg_statistic
+    parameters:
+      table_name: pg_statistic
   register: query_results
 ```
 
