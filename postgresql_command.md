@@ -39,7 +39,8 @@ parameters | yes | | | Parameters of the SQL command as list (if positional para
 - postgresql_command:
     database: my_app
     command: "UPDATE my_table SET status = FALSE AND id < %(id)s"
-        id: 10
+    parameters:
+      id: 10
   register: command_results
 ```
 
